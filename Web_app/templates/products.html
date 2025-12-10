@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Three Tier Demo - Products</title>
+</head>
+<body>
+    <h1>Products</h1>
+
+    {% if products %}
+        <table border="1" cellpadding="5">
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Price</th>
+            </tr>
+            {% for p in products %}
+            <tr>
+                <td>{{ p.id }}</td>
+                <td>{{ p.name }}</td>
+                <td>{{ p.price }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p>No products found or API error.</p>
+    {% endif %}
+</body>
+</html>
